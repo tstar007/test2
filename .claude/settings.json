@@ -1,0 +1,97 @@
+{
+  "permissions": {
+    "defaultMode": "default",
+    "allow": [
+      "Bash(git status*)",
+      "PowerShell(git status*)",
+      "Bash(git diff*)",
+      "PowerShell(git diff*)",
+      "Bash(git log*)",
+      "PowerShell(git log*)",
+      "Bash(git show*)",
+      "PowerShell(git show*)",
+      "Edit(/notes/**)"
+    ],
+    "ask": [
+      "Edit(/requirements/**)",
+      "Edit(/.claude/**)",
+      "Bash(pip install*)",
+      "PowerShell(pip install*)",
+      "Bash(python -m pip install*)",
+      "PowerShell(python -m pip install*)",
+      "Bash(python -m venv*)",
+      "PowerShell(python -m venv*)",
+      "Bash(uv pip install*)",
+      "PowerShell(uv pip install*)",
+      "Bash(uv venv*)",
+      "PowerShell(uv venv*)"
+    ],
+    "deny": [
+      "Edit(/tests/expected/**)",
+
+      "Bash(git commit*)",
+      "PowerShell(git commit*)",
+      "Bash(git -C * commit*)",
+      "PowerShell(git -C * commit*)",
+      "Bash(git -c * commit*)",
+      "PowerShell(git -c * commit*)",
+
+      "Bash(git tag*)",
+      "PowerShell(git tag*)",
+      "Bash(git -C * tag*)",
+      "PowerShell(git -C * tag*)",
+      "Bash(git -c * tag*)",
+      "PowerShell(git -c * tag*)",
+
+      "Bash(git push*)",
+      "PowerShell(git push*)",
+      "Bash(git -C * push*)",
+      "PowerShell(git -C * push*)",
+      "Bash(git -c * push*)",
+      "PowerShell(git -c * push*)",
+
+      "Bash(git reset --hard*)",
+      "PowerShell(git reset --hard*)",
+      "Bash(git -C * reset --hard*)",
+      "PowerShell(git -C * reset --hard*)",
+      "Bash(git -c * reset --hard*)",
+      "PowerShell(git -c * reset --hard*)",
+
+      "Bash(git clean*)",
+      "PowerShell(git clean*)",
+      "Bash(git -C * clean*)",
+      "PowerShell(git -C * clean*)",
+      "Bash(git -c * clean*)",
+      "PowerShell(git -c * clean*)",
+
+      "Bash(cp *expected*)",
+      "Bash(mv *expected*)",
+      "Bash(rm *expected*)",
+      "Bash(touch *expected*)",
+      "Bash(tee *expected*)",
+      "Bash(truncate *expected*)",
+      "Bash(dd *expected*)",
+      "Bash(install *expected*)",
+      "Bash(ln *expected*)",
+      "Bash(git checkout *expected*)",
+      "Bash(git restore *expected*)",
+      "Bash(git rm *expected*)",
+      "Bash(git mv *expected*)",
+
+      "PowerShell(Set-Content *expected*)",
+      "PowerShell(Add-Content *expected*)",
+      "PowerShell(Clear-Content *expected*)",
+      "PowerShell(Out-File *expected*)",
+      "PowerShell(Tee-Object *expected*)",
+      "PowerShell(New-Item *expected*)",
+      "PowerShell(Copy-Item *expected*)",
+      "PowerShell(Move-Item *expected*)",
+      "PowerShell(Rename-Item *expected*)",
+      "PowerShell(Remove-Item *expected*)",
+      "PowerShell(git checkout *expected*)",
+      "PowerShell(git restore *expected*)",
+      "PowerShell(git rm *expected*)",
+      "PowerShell(git mv *expected*)"
+    ]
+  }
+}
